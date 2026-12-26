@@ -36,9 +36,9 @@ Prebuilt binaries: [latest release](https://github.com/eja/tai/releases/latest).
 ## Files & Encryption
 
 - All file browsing, saving, loading, and folder creation are restricted to `-dir` (symlinks outside it are ignored/rejected).
-- `Save chat` writes `.jsonl`. Enter a password to encrypt it with AES-256-GCM (PBKDF2-HMAC-SHA256) as `.jsonl.256`; leave blank for plaintext.
 - `Load chat` decrypts `.jsonl.256` files automatically when prompted for the password.
-- `Save last` writes the last assistant message as plain `.md`.
+- `Save full chat` writes `.jsonl`. Enter a password to encrypt it with AES-256-GCM (PBKDF2-HMAC-SHA256) as `.jsonl.256`; leave blank for plaintext.
+- `Save last message` writes the last assistant message as plain `.md`.
 
 ## Package
 
